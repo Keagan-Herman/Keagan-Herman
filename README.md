@@ -146,7 +146,7 @@ A multi-page, data-driven developer portfolio built around an observatory-inspir
 
 A browser-based music player and visualiser focused on real-time, audio-reactive visuals, GPU-driven effects and music discovery.
 
-[![Live demo](https://img.shields.io/badge/LIVE_DEMO-OPEN-168F78?style=flat-square&logo=vercel&logoColor=white)](https://waveform-music.vercel.app)
+[![Live demo](https://img.shields.io/badge/LIVE_DEMO-OPEN-168F78?style=flat-square&logo=vercel&logoColor=white)](https://wave-form-seven.vercel.app/)
 [![Repository](https://img.shields.io/badge/SOURCE-GITHUB-0B1716?style=flat-square&logo=github)](https://github.com/Keagan-Herman/WaveForm)
 
 </td>
