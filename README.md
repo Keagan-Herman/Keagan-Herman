@@ -241,14 +241,6 @@ A collection of small Claude Code mods covering workflow utilities such as push 
 > *Note:* these cards are served by third-party analytics services. They may show cached data, hit rate limits, or be briefly unavailable if a provider is recovering. The dashboard is deliberately kept small so that one outage does not blank the whole section.
 ---
 
-## ACHIEVEMENTS
-
-**Public GitHub milestones, as they happen.**
-
-The trophy panel above is generated from publicly available GitHub profile data. No awards, certifications or contribution totals are manually claimed here; any displayed milestones are determined by the provider and may change as the profile evolves.
-
----
-
 ## ESTABLISH A CONNECTION
 
 Have a project, an interesting engineering problem or an idea worth exploring? Let's connect.
