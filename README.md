@@ -165,7 +165,7 @@ A collection of small Claude Code mods covering workflow utilities such as push 
 
 ---
 
-## 04 — Cosmic Telemetry
+## Cosmic Telemetry
 
 <div align="center">
 
