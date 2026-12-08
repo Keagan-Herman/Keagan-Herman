@@ -4,7 +4,6 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Keagan--Herman-0B1716?style=for-the-badge&logo=github&logoColor=62E6C5)](https://github.com/Keagan-Herman)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0B1716?style=for-the-badge&logo=linkedin&logoColor=62E6C5)](https://www.linkedin.com/in/keagan-herman-712b22230/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0B1716?style=for-the-badge&logo=vercel&logoColor=62E6C5)](https://portfolio-keagan-herman1.vercel.app)
 
